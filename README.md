@@ -7,7 +7,6 @@
 <br /><br />
 
 <a href="https://www.linkedin.com/in/bernardo-teixeira-031076167/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://bernardo-teixeira-691.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 <a href="https://x.com/teixeira881"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
 </div>
@@ -105,13 +104,3 @@ Earlier .NET work lives in **[ApolloBus](https://github.com/bteixeira691/ApolloB
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=bteixeira691&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 
 </div>
-
-## ✍️ Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [Minimal API VS FastEndpoints in C#](https://bernardo-teixeira-691.medium.com/fastendpoints-vs-minimal-api-in-c-7063dc307647?source=rss-9c3efd506361------2)
-- [From APIs to Flow: The Evolution of Real-Time Data Integration](https://bernardo-teixeira-691.medium.com/from-apis-to-flow-the-evolution-of-real-time-data-integration-4ab7aec42069?source=rss-9c3efd506361------2)
-- [The Future of Integration: How Flow Architectures Will Revolutionize Data Exchange](https://bernardo-teixeira-691.medium.com/the-future-of-integration-how-flow-architectures-will-revolutionize-data-exchange-9b2d5a652f98?source=rss-9c3efd506361------2)
-- [Maintain data consistency in a microservice architecture](https://bernardo-teixeira-691.medium.com/maintain-data-consistency-in-a-microservice-architecture-da6e376c1374?source=rss-9c3efd506361------2)
-- [Do I need Sagas in my Microservices?](https://bernardo-teixeira-691.medium.com/do-i-need-sagas-in-my-microservices-8567b19bda29?source=rss-9c3efd506361------2)
-<!-- BLOG-POST-LIST:END -->
